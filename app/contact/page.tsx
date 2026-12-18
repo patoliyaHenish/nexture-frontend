@@ -43,7 +43,8 @@ export default function ContactPage() {
     setError("");
     setSubmitted(false);
 
-    const formData = new FormData(e.currentTarget);
+    const form = e.currentTarget;
+    const formData = new FormData(form);
     const payload = {
       name: formData.get("company") || formData.get("name"),
       company: formData.get("company") || formData.get("name"),
@@ -68,7 +69,7 @@ export default function ContactPage() {
       }
 
       setSubmitted(true);
-      e.currentTarget.reset();
+      form.reset();
     } catch {
       setError("Something went wrong. Please try again or call us directly.");
     } finally {
