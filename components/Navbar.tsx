@@ -39,9 +39,12 @@ export default function Navbar() {
         className="!border-b !border-zinc-800 !bg-[#030b1a]/95 !backdrop-blur-md"
       >
         <Toolbar className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-2 sm:px-6 lg:px-12">
-          <span className="cursor-default text-lg font-extrabold tracking-tight text-white sm:text-xl">
+          <Link
+            href="/"
+            className="text-lg font-extrabold tracking-tight text-white sm:text-xl"
+          >
             NEXTURE <span className="text-sky-400">INDUSTRIES</span>
-          </span>
+          </Link>
 
           {/* Desktop Navigation */}
           <div className="hidden items-center gap-2 md:flex">
