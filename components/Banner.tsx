@@ -88,13 +88,15 @@ const services = [
 export default function Banner() {
   return (
     <section className="relative w-full overflow-hidden bg-[#04122b] text-white">
-      {/* Background YouTube Video */}
+      {/* Background Video */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        <iframe
-          src="https://www.youtube.com/embed/Rm0dDz-DEvo?autoplay=1&mute=1&loop=1&playlist=Rm0dDz-DEvo&controls=0&showinfo=0&rel=0&modestbranding=1&playsinline=1"
-          title="Nexture Industries Precision Machining Background"
-          allow="autoplay; encrypted-media"
-          className="absolute left-1/2 top-1/2 h-[56.25vw] min-h-full w-[177.78vh] min-w-full -translate-x-1/2 -translate-y-1/2 border-0"
+        <video
+          src="/banner-video.mp4"
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="h-full w-full object-cover object-center"
         />
         {/* Left-to-right dark blue gradient overlay for text readability */}
         <div className="absolute inset-0 bg-gradient-to-r from-[#031026]/95 via-[#061c3d]/80 to-transparent" />
