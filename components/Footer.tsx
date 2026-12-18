@@ -57,6 +57,14 @@ export default function Footer() {
               </li>
               <li>
                 <Link
+                  href="/services"
+                  className="transition-colors hover:text-sky-400"
+                >
+                  Services
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/contact"
                   className="transition-colors hover:text-sky-400"
                 >
