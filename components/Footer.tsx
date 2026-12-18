@@ -48,9 +48,12 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <span className="cursor-default transition-colors hover:text-sky-400">
+                <Link
+                  href="/products"
+                  className="transition-colors hover:text-sky-400"
+                >
                   Products
-                </span>
+                </Link>
               </li>
               <li>
                 <Link

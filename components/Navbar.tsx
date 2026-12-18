@@ -44,27 +44,16 @@ export default function Navbar() {
 
           {/* Desktop Navigation */}
           <div className="hidden items-center gap-2 md:flex">
-            {navLinks.map((link) =>
-              link.label === "Home" ||
-              link.label === "About" ||
-              link.label === "Contact" ? (
-                <Button
-                  key={link.label}
-                  component={Link}
-                  href={link.href}
-                  className="!rounded-lg !px-4 !py-2 !text-sm !font-medium !normal-case !text-zinc-300 transition-colors hover:!bg-white/10 hover:!text-white"
-                >
-                  {link.label}
-                </Button>
-              ) : (
-                <Button
-                  key={link.label}
-                  className="!rounded-lg !px-4 !py-2 !text-sm !font-medium !normal-case !text-zinc-300 transition-colors hover:!bg-white/10 hover:!text-white"
-                >
-                  {link.label}
-                </Button>
-              )
-            )}
+            {navLinks.map((link) => (
+              <Button
+                key={link.label}
+                component={Link}
+                href={link.href}
+                className="!rounded-lg !px-4 !py-2 !text-sm !font-medium !normal-case !text-zinc-300 transition-colors hover:!bg-white/10 hover:!text-white"
+              >
+                {link.label}
+              </Button>
+            ))}
             <Button
               component={Link}
               href="/contact"
@@ -123,53 +112,28 @@ export default function Navbar() {
         <List className="px-3 py-4">
           {navLinks.map((link) => (
             <ListItem key={link.label} disablePadding className="mb-1">
-              {link.label === "Home" ||
-              link.label === "About" ||
-              link.label === "Contact" ? (
-                <ListItemButton
-                  component={Link}
-                  href={link.href}
-                  onClick={toggleDrawer}
-                  sx={{
-                    borderRadius: 2,
-                    "&:hover": { bgcolor: "rgba(255, 255, 255, 0.1)" },
-                  }}
-                >
-                  <ListItemText
-                    primary={link.label}
-                    slotProps={{
-                      primary: {
-                        sx: {
-                          color: "#f4f4f5",
-                          fontSize: "0.95rem",
-                          fontWeight: 500,
-                        },
+              <ListItemButton
+                component={Link}
+                href={link.href}
+                onClick={toggleDrawer}
+                sx={{
+                  borderRadius: 2,
+                  "&:hover": { bgcolor: "rgba(255, 255, 255, 0.1)" },
+                }}
+              >
+                <ListItemText
+                  primary={link.label}
+                  slotProps={{
+                    primary: {
+                      sx: {
+                        color: "#f4f4f5",
+                        fontSize: "0.95rem",
+                        fontWeight: 500,
                       },
-                    }}
-                  />
-                </ListItemButton>
-              ) : (
-                <ListItemButton
-                  onClick={toggleDrawer}
-                  sx={{
-                    borderRadius: 2,
-                    "&:hover": { bgcolor: "rgba(255, 255, 255, 0.1)" },
+                    },
                   }}
-                >
-                  <ListItemText
-                    primary={link.label}
-                    slotProps={{
-                      primary: {
-                        sx: {
-                          color: "#f4f4f5",
-                          fontSize: "0.95rem",
-                          fontWeight: 500,
-                        },
-                      },
-                    }}
-                  />
-                </ListItemButton>
-              )}
+                />
+              </ListItemButton>
             </ListItem>
           ))}
         </List>
