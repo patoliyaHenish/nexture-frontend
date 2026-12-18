@@ -133,17 +133,28 @@ export default function ServicesPage() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
-            {strengths.map((item) => (
-              <Paper
-                key={item}
-                elevation={0}
-                className="flex items-center gap-2.5 !rounded-xl !border !border-zinc-200 !bg-slate-50/70 !px-4 !py-3.5 text-xs font-semibold text-zinc-800 sm:text-sm"
-              >
-                <CheckCircleIcon className="!h-4 !w-4 !shrink-0 !text-sky-600" />
-                <span>{item}</span>
-              </Paper>
-            ))}
+          <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-12">
+            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:col-span-7">
+              {strengths.map((item) => (
+                <Paper
+                  key={item}
+                  elevation={0}
+                  className="flex items-center gap-2.5 !rounded-xl !border !border-zinc-200 !bg-slate-50/70 !px-4 !py-3.5 text-xs font-semibold text-zinc-800 sm:text-sm"
+                >
+                  <CheckCircleIcon className="!h-4 !w-4 !shrink-0 !text-sky-600" />
+                  <span>{item}</span>
+                </Paper>
+              ))}
+            </div>
+
+            <div className="relative min-h-[240px] overflow-hidden rounded-2xl border border-zinc-200/80 shadow-lg shadow-sky-950/5 lg:col-span-5 lg:min-h-full">
+              <Image
+                src={experienceImg}
+                alt="Nexture Industries Core Strengths & CNC/VMC Facilities"
+                fill
+                className="object-cover object-center"
+              />
+            </div>
           </div>
         </div>
       </section>
