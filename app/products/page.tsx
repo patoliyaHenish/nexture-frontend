@@ -123,7 +123,7 @@ export default function ProductsPage() {
       </section>
 
       {/* Key Services & Capabilities */}
-      <section className="bg-white py-12 sm:py-16">
+      <section className="bg-white pb-4 pt-10 sm:pb-6 sm:pt-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-12">
           <div className="mb-8 flex items-center gap-2.5">
             <PrecisionManufacturingIcon className="!h-6 !w-6 !text-sky-600" />
@@ -162,7 +162,7 @@ export default function ProductsPage() {
       </section>
 
       {/* Inspection Facilities */}
-      <section className="bg-white pb-12 pt-4 sm:pb-16 sm:pt-6">
+      <section className="bg-white pb-4 pt-4 sm:pb-6 sm:pt-6">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-12">
           <div className="mb-8 flex items-center gap-2.5">
             <StraightenIcon className="!h-6 !w-6 !text-sky-600" />
@@ -198,7 +198,7 @@ export default function ProductsPage() {
       </section>
 
       {/* Why Work With Us + CTA */}
-      <section className="bg-white pb-14 pt-4 sm:pb-20 sm:pt-6">
+      <section className="bg-white pb-10 pt-4 sm:pb-14 sm:pt-6">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-12">
           <div className="rounded-3xl bg-gradient-to-br from-[#04122b] via-[#071f44] to-[#0a2a5e] p-8 text-white shadow-xl sm:p-12">
             <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">

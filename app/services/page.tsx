@@ -82,7 +82,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Quality & Manufacturing Practices */}
-      <section className="bg-white py-12 sm:py-16">
+      <section className="bg-white pb-4 pt-10 sm:pb-6 sm:pt-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-12">
           <div className="mb-8 flex items-center gap-2.5">
             <VerifiedUserIcon className="!h-6 !w-6 !text-sky-600" />
@@ -124,7 +124,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Strengths */}
-      <section className="bg-white pb-12 pt-4 sm:pb-16 sm:pt-6">
+      <section className="bg-white pb-4 pt-4 sm:pb-6 sm:pt-6">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-12">
           <div className="mb-8 flex items-center gap-2.5">
             <EngineeringIcon className="!h-6 !w-6 !text-sky-600" />
@@ -160,7 +160,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Customer & Industry Support */}
-      <section className="bg-white pb-14 pt-4 sm:pb-20 sm:pt-6">
+      <section className="bg-white pb-10 pt-4 sm:pb-14 sm:pt-6">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-12">
           <div className="rounded-3xl bg-gradient-to-br from-[#04122b] via-[#071f44] to-[#0a2a5e] p-8 text-white shadow-xl sm:p-12">
             <div className="flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
